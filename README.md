@@ -10,7 +10,7 @@ Last updated 2026-12-22
 
 ### What the app uses
 
-PageLamp turns a picture of a paper page into speech on your iPhone or iPad. The camera is used only when you scan a page. Choosing a photo gives PageLamp that picture and nothing else. You can turn camera access off at any time in the Settings app; choosing a photo still works. PageLamp keeps each saved page as a picture, the words found in it, the reading order and your place, plus your voice, speed and appearance choices. Finding the words and reading them aloud happen on the device with Apple’s own tools. PageLamp has no account, ads, analytics or server, and sends your pages nowhere.
+PageLamp turns a picture of a paper page into speech on your iPhone or iPad. The camera is used only when you scan a page. Choosing a photo gives PageLamp that picture and nothing else. You can turn camera access off at any time in the Settings app; choosing a photo still works. PageLamp keeps each saved page as a picture, the words found in it, the reading order and your place, plus your voice, speed and appearance choices. Finding the words and reading them aloud happen on the device with Apple’s own tools. PageLamp has no account, ads, analytics or server, and sends your pages nowhere. They leave the device only in your own device backups and in a backup file you choose to save.
 
 ### Sharing and services
 
